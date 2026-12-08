@@ -1,0 +1,6 @@
+Model,CV RMSE (log),Test RMSE ($),Test MAE ($),Test R²,Test MAPE (%)
+Ridge Regression,0.12,18113.32,12483.38,0.9593,7.11
+Linear Regression,0.1449,18451.64,12931.69,0.9578,7.51
+Gradient Boosting Regressor,0.1267,21719.14,13484.7,0.9415,7.29
+Random Forest Regressor,0.1417,25927.57,15886.98,0.9166,8.65
+Decision Tree Regressor,0.1868,35149.82,23913.21,0.8467,13.45
